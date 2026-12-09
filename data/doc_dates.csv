@@ -1,0 +1,10 @@
+doc_id,basis,kind,effective_date
+proc-11046,alcohol,duty_initial,2026-08-22
+proc-11047,dairy,duty_initial,2026-08-22
+proc-11048,vehicles,duty_initial,2026-08-22
+proc-11064,alcohol,scope_change,2026-09-15
+proc-11065,vehicles,scope_change,2026-09-15
+proc-11061,alcohol,import_ban,2026-09-29
+proc-11062,dairy,import_ban,2026-09-29
+proc-11063,vehicles,import_ban,2026-09-29
+proc-11076,vehicles,scope_change,2026-10-30
